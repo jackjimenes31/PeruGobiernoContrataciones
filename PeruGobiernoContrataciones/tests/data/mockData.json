@@ -1,0 +1,155 @@
+{
+    "licitaciones": [
+        {
+            "titulo": "Construcción de Carretera Panamericana Sur - Tramo Ica-Nazca",
+            "descripcion": "Rehabilitación y mejoramiento de 145km de carretera incluyendo señalización, obras de arte y drenaje",
+            "presupuestoMaximo": "150000000",
+            "diasHastaCierre": 60,
+            "sector": "Transportes y Comunicaciones",
+            "ubicacion": "Ica - Nazca"
+        },
+        {
+            "titulo": "Ampliación del Hospital Nacional Goyeneche - Arequipa",
+            "descripcion": "Construcción de nuevo pabellón de emergencias con 200 camas, equipamiento médico y sistema de gestión hospitalaria",
+            "presupuestoMaximo": "85000000",
+            "diasHastaCierre": 45,
+            "sector": "Salud",
+            "ubicacion": "Arequipa"
+        },
+        {
+            "titulo": "Modernización del Sistema de Agua Potable - Cusco Centro Histórico",
+            "descripcion": "Renovación de redes de agua potable y alcantarillado con tecnología no invasiva en zona patrimonio de la humanidad",
+            "presupuestoMaximo": "42000000",
+            "diasHastaCierre": 30,
+            "sector": "Vivienda y Saneamiento",
+            "ubicacion": "Cusco"
+        },
+        {
+            "titulo": "Implementación de Red de Fibra Óptica Rural - Amazonas",
+            "descripcion": "Despliegue de 800km de fibra óptica para conectividad en zonas rurales de Amazonas",
+            "presupuestoMaximo": "28000000",
+            "diasHastaCierre": 50,
+            "sector": "Telecomunicaciones",
+            "ubicacion": "Amazonas"
+        },
+        {
+            "titulo": "Construcción de Colegio de Alto Rendimiento - Piura",
+            "descripcion": "Infraestructura educativa moderna con laboratorios, residencias estudiantiles y áreas deportivas para 500 alumnos",
+            "presupuestoMaximo": "35000000",
+            "diasHastaCierre": 40,
+            "sector": "Educación",
+            "ubicacion": "Piura"
+        }
+    ],
+    "proveedores": [
+        {
+            "nombre": "Constructora Lima SAC",
+            "ruc": "20123456789",
+            "especialidad": "Infraestructura vial",
+            "experiencia": "15 años"
+        },
+        {
+            "nombre": "Ingenieros & Asociados del Perú",
+            "ruc": "20987654321",
+            "especialidad": "Edificaciones hospitalarias",
+            "experiencia": "20 años"
+        },
+        {
+            "nombre": "Obras Sanitarias del Sur EIRL",
+            "ruc": "20456789123",
+            "especialidad": "Saneamiento",
+            "experiencia": "12 años"
+        },
+        {
+            "nombre": "TeleCom Solutions Peru SAC",
+            "ruc": "20789123456",
+            "especialidad": "Telecomunicaciones",
+            "experiencia": "8 años"
+        },
+        {
+            "nombre": "Grupo Constructor Nacional",
+            "ruc": "20321654987",
+            "especialidad": "Infraestructura educativa",
+            "experiencia": "18 años"
+        }
+    ],
+    "hitos_tipo": [
+        {
+            "nombre": "Excavación y movimiento de tierras",
+            "porcentaje": 15,
+            "duracion_dias": 30
+        },
+        {
+            "nombre": "Cimentación y estructuras",
+            "porcentaje": 25,
+            "duracion_dias": 60
+        },
+        {
+            "nombre": "Levantamiento de muros y techos",
+            "porcentaje": 20,
+            "duracion_dias": 45
+        },
+        {
+            "nombre": "Instalaciones eléctricas y sanitarias",
+            "porcentaje": 15,
+            "duracion_dias": 30
+        },
+        {
+            "nombre": "Acabados y pintura",
+            "porcentaje": 15,
+            "duracion_dias": 25
+        },
+        {
+            "nombre": "Entrega y liquidación",
+            "porcentaje": 10,
+            "duracion_dias": 15
+        }
+    ],
+    "oraculos_configuracion": {
+        "software_inbound": {
+            "apis": [
+                "SIAF",
+                "SEACE",
+                "SUNAT"
+            ],
+            "validaciones": [
+                "disponibilidad_presupuestal",
+                "capacidad_legal",
+                "cumplimiento_tributario"
+            ]
+        },
+        "hardware_iot": {
+            "dispositivos": [
+                "GPS",
+                "Básculas",
+                "Drones",
+                "eSIMs"
+            ],
+            "metricas": [
+                "movimiento_tierra_m3",
+                "ubicacion_maquinaria",
+                "avance_fisico_porcentaje"
+            ]
+        },
+        "humano_consenso": {
+            "roles": [
+                "Supervisor de obra",
+                "Auditor interno",
+                "Representante del Estado"
+            ],
+            "esquema": "multicriterio"
+        },
+        "salida_outbound": {
+            "integraciones": [
+                "Sistema bancario tradicional",
+                "Pasarela de pagos",
+                "Convertidor token-fiat"
+            ],
+            "monedas": [
+                "PEN",
+                "USD",
+                "ETH"
+            ]
+        }
+    }
+}
